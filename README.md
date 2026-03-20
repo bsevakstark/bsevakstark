@@ -1,7 +1,5 @@
-## Hi there 👋
-
 # 💫 About Me:
-I am currently doing biomedical informatics and data science in Arizona State University, searching for a job or internship working mostly on biological dataset  
+M.S. Biomedical Informatics at Arizona State University. I build bioinformatics pipelines and ML models for genomics, transcriptomics, and clinical data. Interested in precision medicine, rare disease research, and computational biology.
 
 
 ## 🌐 Socials:
@@ -13,6 +11,9 @@ I am currently doing biomedical informatics and data science in Arizona State Un
 ![](https://github-readme-stats.vercel.app/api?username=bsevakstark&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=bsevakstark&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=bsevakstark&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=bsevakstark&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=bsevakstark&icon=0&color=0)](https://visitcount.itsvg.in)
